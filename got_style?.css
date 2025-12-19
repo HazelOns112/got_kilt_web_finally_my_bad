@@ -1,0 +1,176 @@
+
+html {
+    background: #fdfcf1;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: auto auto auto;
+    grid-column-gap: 10px;
+    max-width: 90%;
+    margin: 0 auto;
+    background: #f1e9d3;
+}
+
+
+header {
+    background-color: #748d5e;
+    width: 100%;
+    text-align: right;
+    grid-column-start: 1;
+    grid-column-end: -1;
+    grid-row-start: 1;
+    grid-row-end: 2;
+
+}
+h1 {
+    color: white;
+    margin-top: 70px;
+    font-size: 80px;
+    text-align: center;
+    letter-spacing: 5px ;
+}
+.topnav {
+    height: 100px;
+    background-color: #b6ac89;
+}
+.logo {
+    margin-right: 50px;
+    margin-left: 5px;
+    margin-top: 10px;
+    float: left;
+}
+.topnav button {
+    align-content: center;
+    color: black;
+    background-color: #f1e9d3;
+    border-radius: 5px;
+    margin-top : 30px;
+    margin-right: 10px;
+    margin-left: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: none;
+    font-size: 15px;
+    font-family: "Times New Roman", Times, serif;
+}
+.topnav button:hover {
+    background-color: #748d5e;
+}
+.topnav a  {
+    padding: 10px;
+}
+.search{
+    margin-left: 50px;
+    border-radius: 5px;
+    border: none;
+}
+.icons {
+    float: right;
+    margin-right: 30px;
+    margin-top: 20px;
+    background-color: #211800;
+    border-radius: 5px;
+    border: 5px solid #211800 ;
+}
+
+main {
+    grid-column-start: 2;
+    grid-column-end: -1;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+.slideshow-container {
+    margin-left: 100px;
+    margin-top: 25px;
+    position: relative;
+
+}
+.fade {
+    animation-name: fade;
+    animation-duration: 2s;
+}
+
+@keyframes fade {
+    from {opacity: .7}
+    to {opacity: 1}
+}
+.welcome {
+    text-align: center;
+    background-color: #b6ac89;
+    color: white;
+    padding: 20px;
+    margin: 50px auto;
+    font-family: "Times New Roman", Times, serif;
+    max-width: 75%;
+}
+.shortcut_images{
+    display: flex; /* Activates Flexbox */
+    justify-content: space-around; /* Distributes space evenly around items */
+    gap: 20px
+}
+figure img {
+    border: 5px #748d5e solid;
+    padding: 4px;
+    margin: auto; /* Centers the figure on the page if the width is defined */
+    max-width: 500px; /* Optional: Sets a maximum width for the figure */
+}
+
+figcaption {
+    background-color: #748d5e;
+    color: white;
+    font-style: italic;
+    padding: 2px;
+    text-align: center; /* Centers the caption text */
+}
+
+.shortcut {
+    background: none;
+    border: none;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+aside {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 2;
+    grid-row-end: -1;
+    background-color: #748d5e;
+}
+.aside_content{
+    background-color: #b6ac89;
+    color: white;
+    text-align: left;
+    padding-top: 10px;
+}
+.aside_title{
+    color: white;
+    text-align: center;
+    background-color: #b6ac89;
+    padding: 5px;
+    border: 2px solid #ab9b64;
+}
+.aside_content a{
+    padding: 10px;
+}
+.aside_content hr {
+    color: #d7cdb5;
+
+}
+footer{
+    grid-column-start: 1;
+    grid-column-end: -1;
+    background-color: #748d5e;
+    margin-top: 50px;
+    padding: 20px;
+}
+.contact {
+    color: white;
+    padding: 20px;
+    margin-left: 125px;
+}
+

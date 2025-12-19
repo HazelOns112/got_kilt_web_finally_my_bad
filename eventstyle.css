@@ -1,0 +1,108 @@
+html {
+    background: #fdfcf1;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: auto auto auto;
+    grid-column-gap: 10px;
+    max-width: 90%;
+    margin: 0 auto;
+    background: #f1e9d3;
+}
+
+
+header {
+    background-color: #748d5e;
+    width: 100%;
+    text-align: right;
+    grid-column-start: 1;
+    grid-column-end: -1;
+    grid-row-start: 1;
+    grid-row-end: 2;
+
+}
+h1 {
+    color: white;
+    margin-top: 70px;
+    font-size: 80px;
+    text-align: center;
+    letter-spacing: 5px ;
+}
+.topnav {
+    height: 100px;
+    background-color: #b6ac89;
+}
+.logo {
+    margin-right: 50px;
+    margin-left: 5px;
+    margin-top: 10px;
+    float: left;
+}
+.topnav button {
+    align-content: center;
+    color: black;
+    background-color: #f1e9d3;
+    border-radius: 5px;
+    margin-top : 30px;
+    margin-right: 10px;
+    margin-left: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: none;
+    font-size: 15px;
+    font-family: "Times New Roman", Times, serif;
+}
+.topnav button:hover {
+    background-color: #748d5e;
+}
+.topnav a  {
+    padding: 10px;
+}
+.search{
+    margin-left: 50px;
+    border-radius: 5px;
+    border: none;
+}
+.icons {
+    float: right;
+    margin-right: 30px;
+    margin-top: 20px;
+    background-color: #211800;
+    border-radius: 5px;
+    border: 5px solid #211800 ;
+}
+
+main {
+    grid-column-start: 2;
+    grid-column-end: -1;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+
+.calendar{
+    background-color: #d7e2c5;
+    color: #1a1402;
+    margin: 10px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+
+footer{
+    grid-column-start: 1;
+    grid-column-end: -1;
+    background-color: #748d5e;
+    margin-top: 50px;
+    padding: 20px;
+}
+.contact {
+    color: white;
+    padding: 20px;
+    margin-left: 125px;
+}
